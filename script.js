@@ -1,10 +1,3 @@
-
-// ==========================================
-// CYBERSMITH AI - CHATBOT
-// Gemini API + Saved Chat History
-// ==========================================
-
-
 // 1. CONFIGURATION
 const API_KEY = prompt("Enter your Gemini API key:");
 
