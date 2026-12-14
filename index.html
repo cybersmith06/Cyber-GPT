@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CyberSmith AI</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo-container">
+                
+                <i class="fa-brands fa-openai logo"></i>
+
+                <h2>CyberSmith <span>AI</span></h2>
+            </div>
+
+            <button id="newChatBtn">+ New Chat</button>
+
+            <button id="clearChatBtn">Clear Chat</button>
+
+            <h3>Conversations</h3>
+
+            <div id="chatHistory"></div>
+
+        </aside>
+
+
+        <!-- MAIN CHAT -->
+        <main class="main-content">
+
+            <!-- HEADER -->
+            <header class="topbar">
+                <h2>CyberSmith <span>AI</span></h2>
+                <p>AI Assistant</p>
+            </header>
+
+
+            <!-- MESSAGES -->
+            <section id="chatMessages">
+
+                <div class="welcome">
+                    <i class="fa-brands welcome-logo fa-openai"></i> 
+                    <h2>Welcome to <span>CyberSmith AI</span></h2>
+                    <p>How can I help you today?</p>
+                </div>
+
+            </section>
+
+
+            <!-- LOADING -->
+            <div id="loading" class="loading hidden">
+                CyberSmith AI is thinking...
+            </div>
+
+
+            <!-- MESSAGE INPUT -->
+            <div class="chat-input-area">
+
+                <form id="chatForm">
+
+                    <textarea
+                        id="messageInput"
+                        placeholder="Message CyberSmith AI..."
+                        rows="1"
+                    ></textarea>
+
+                    <button id="sendBtn" type="submit">
+                        ➤
+                    </button>
+
+                </form>
+
+                <p class="input-footer">
+                    CyberSmith AI can make mistakes.
+                    Verify important information.
+                </p>
+
+            </div>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
